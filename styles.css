@@ -200,3 +200,52 @@ section.block + section.block { padding-top: 0; }
   .chat { padding: 26px 18px 20px; border-radius: 28px; }
   .bubble { font-size: 15px; }
 }
+
+/* Language switch and header nav (v2: guide + Russian) */
+.site-nav { align-items: center; }
+.lang {
+  border: 1px solid rgba(169, 189, 220, 0.4); border-radius: 999px;
+  padding: 3px 11px; font-size: 14px !important; font-weight: 600; letter-spacing: 0.04em;
+}
+.lang:hover { border-color: var(--on-navy); }
+html[lang="ru"] .hero h1 { max-width: 13ch; }
+html[lang="ru"] .block h2 { max-width: 20ch; }
+
+/* How-to guide */
+.guide { max-width: 980px; padding-top: 56px; padding-bottom: 56px; }
+.guide-toc { margin: 0 0 48px; padding: 20px 24px; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; }
+.guide-toc ol { margin: 0; padding-left: 22px; columns: 2; column-gap: 40px; }
+.guide-toc li { margin: 4px 0; }
+.guide-step { display: grid; grid-template-columns: 1fr 260px; gap: 48px; align-items: start; padding: 40px 0; border-top: 1px solid var(--line); scroll-margin-top: 16px; }
+.guide-step.no-shot { grid-template-columns: 1fr; }
+.guide-step h2 { font-size: 26px; letter-spacing: -0.02em; margin: 0 0 12px; display: flex; gap: 12px; align-items: baseline; }
+.guide-step h2 .n {
+  font-family: var(--money); font-weight: 700; font-size: 15px; color: #fff; background: var(--blue);
+  width: 30px; height: 30px; border-radius: 50%; flex: none;
+  display: inline-flex; align-items: center; justify-content: center; transform: translateY(-3px);
+}
+.guide-step p, .guide-step li { color: var(--ink); }
+.guide-step p { margin: 0 0 12px; }
+.guide-step ul, .guide-step ol { margin: 0 0 12px; padding-left: 22px; }
+.guide-step li { margin: 4px 0; }
+.guide-step .tip { background: #e8f0ff; border-radius: 12px; padding: 12px 16px; color: var(--ink); font-size: 16px; }
+.guide-step figure { margin: 0; }
+.guide-step .phone { max-width: 260px; }
+.ui { font-weight: 650; white-space: nowrap; }
+.prose .note { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; color: var(--ink-2); font-size: 16px; }
+
+@media (max-width: 860px) {
+  .guide-step { grid-template-columns: 1fr; gap: 24px; }
+  .guide-step .phone { max-width: 240px; margin: 0 auto; }
+  .guide-toc ol { columns: 1; }
+}
+.guide-step > div { min-width: 0; }
+@media (max-width: 480px) {
+  .site-header .wrap { gap: 10px; }
+  .brand { font-size: 18px; gap: 10px; }
+  .site-nav { gap: 12px; }
+  .site-nav a { font-size: 14px; }
+  .lang { padding: 2px 8px; }
+  .ui { white-space: normal; }
+}
+.page-title h1, .hero h1, .block h2 { overflow-wrap: break-word; hyphens: auto; }
