@@ -252,3 +252,15 @@ html[lang="ru"] .block h2 { max-width: 20ch; }
 }
 .page-title h1, .hero h1, .block h2 { overflow-wrap: break-word; }
 @media (max-width: 480px) { .page-title h1 { hyphens: auto; } }
+
+/* Narrow phones: the logo never shrinks under the menu (Russian menu is longer) */
+.brand { flex-shrink: 0; white-space: nowrap; }
+@media (max-width: 400px) {
+  .site-header .wrap { gap: 8px; }
+  .brand { font-size: 16px; gap: 8px; }
+  .brand img { width: 32px; height: 32px; }
+  .site-nav { gap: 10px; }
+  .site-nav a { font-size: 13px; }
+  .lang { padding: 2px 6px; }
+}
+@media (max-width: 340px) { .brand { font-size: 0; gap: 0; } }
