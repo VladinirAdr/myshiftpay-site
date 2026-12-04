@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MyShiftPay for Android — Early Access</title>
+  <meta name="description" content="Download MyShiftPay for Android (Early Access): how to install, how to update without losing your shifts, and what to know before you start.">
+  <meta name="theme-color" content="#061633">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <meta property="og:title" content="MyShiftPay for Android — Early Access">
+  <meta property="og:image" content="https://myshiftpayapp.com/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" hreflang="en" href="https://myshiftpayapp.com/android/">
+  <link rel="alternate" hreflang="ru" href="https://myshiftpayapp.com/ru/android/">
+  <link rel="alternate" hreflang="x-default" href="https://myshiftpayapp.com/android/">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../"><img src="../assets/apple-touch-icon.png" alt="" width="36" height="36">MyShiftPay</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="../how-to.html">How to use</a>
+        <a href="../support.html">Support</a>
+        <a class="lang" href="../ru/android/" hreflang="ru" lang="ru" aria-label="Русская версия">RU</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-title"><div class="wrap">
+      <p class="early">Early Access</p>
+      <h1>MyShiftPay for Android</h1>
+      <p>Version 1.7.0 (build 2) · APK file, about 115 MB · Requires Android 7.0 or later · Free</p>
+      <!--
+        DOWNLOAD LINK. Replace the <span> below with
+          <a class="download" href="EXACT_URL_OF_THE_APK_IN_THE_GITHUB_RELEASE">Download APK</a>
+        only after the GitHub Release exists and the downloaded file's SHA-256 matches the one in "Check the file".
+        Change the version above, the SHA-256 below and the Russian page (ru/android/) in the same change.
+      -->
+      <span class="download" aria-disabled="true">Download APK <small>link coming soon</small></span>
+    </div></div>
+
+    <div class="wrap prose">
+      <p class="note"><b>Early Access</b> means a first version for a small group of movers. MyShiftPay for Android is not on Google Play yet: you download the app file from this page and install it yourself. It needs Android 7.0 or later to install, but so far it has been tested only on an Android 17 emulator. Testing on real phones is still pending and starts with this group. If something looks wrong, <a href="#feedback">tell us</a>.</p>
+
+      <h2 id="install">Install</h2>
+      <p class="muted">The names of screens, buttons and settings below may differ depending on your phone's maker and Android version.</p>
+      <ol>
+        <li>On your Android phone, tap <span class="ui">Download APK</span> on this page.</li>
+        <li>Your browser may warn you about downloading an app file. Such warnings are common for app files downloaded outside Google Play, and their wording varies. Keep the file only if you downloaded it from this page.</li>
+        <li>Open the downloaded file (from the browser's downloads or the Files app).</li>
+        <li>Allow the installation:
+          <ul>
+            <li><b>Android 8.0 and later:</b> Android asks you to allow the app you opened the file with (your browser or Files) to install unknown apps. Tap <span class="ui">Settings</span>, turn on <span class="ui">Allow from this source</span>, then go back.</li>
+            <li><b>Android 7:</b> if Android says the installation is blocked, turn on <span class="ui">Unknown sources</span> in <span class="ui">Settings → Security</span>, or allow just this one installation if your phone offers that.</li>
+          </ul>
+          After installing, you can turn this permission off again.</li>
+        <li>Tap <span class="ui">Install</span>, then <span class="ui">Open</span>.</li>
+      </ol>
+      <p>Google Play Protect may show a message because the app does not come from Google Play, for example offering to scan it. Read the message carefully. Do not turn Play Protect off. If it blocks the installation, write to us and we will help.</p>
+
+      <h2 id="update">Update without losing your shifts</h2>
+      <p class="warn"><b>Never delete the app to install a new version.</b> Deleting MyShiftPay may permanently delete every shift you saved, and recovery is not guaranteed.</p>
+      <ol>
+        <li>Download the new version from this page.</li>
+        <li>Open the file. Android asks whether you want to update this app: tap <span class="ui">Update</span>.</li>
+        <li>Open MyShiftPay. Your companies, positions and shifts are all still there.</li>
+      </ol>
+      <p>If Android says <span class="ui">App not installed</span>, or that the package conflicts with an existing one, stop. Do not delete the app. Write to us instead.</p>
+      <p>The app does not update itself and does not check for updates. New versions appear on this page.</p>
+
+      <h2 id="data">Your data: no backup yet</h2>
+      <p>Your shifts are stored only on this phone. There is no account, no cloud and, for now, no export or backup in the app. If you delete the app, reset or lose the phone, or move to a new phone, your shifts can be lost for good.</p>
+      <p>Android may include app data in your phone's own backup, but we have not verified that it works for MyShiftPay, so please do not rely on it.</p>
+      <p><b>Until backup is available, keep a separate record of your shifts.</b> For example, at the end of each week open the week, tap <span class="ui">Share</span> and send the report to yourself by email or text, or take a screenshot.</p>
+
+      <h2 id="math">How the pay is calculated</h2>
+      <ul>
+        <li><b>The app calculates overtime for each shift on its own.</b> If a shift goes past its overtime start (for example after 8 hours at 1.5×), the app counts the hours after it at the overtime rate.</li>
+        <li><b>Shifts are not added together for overtime.</b> Two shifts on the same day, for the same company or different ones, each count their own hours.</li>
+        <li><b>There is no weekly overtime</b>, such as overtime after 40 hours a week. If your company pays weekly overtime, the app's totals may differ from your pay.</li>
+        <li><b>Check the total before you tap Save.</b> The total updates as you type, and the app does not warn you about some input mistakes, like 80 hours instead of 8.</li>
+      </ul>
+      <p>MyShiftPay calculates pay from the numbers you enter and the rules you set. It is a personal record, not a payroll service, and it does not guarantee your actual wages. Compare your recorded earnings with your employer's pay statement, and if they differ, review both.</p>
+
+      <h2 id="check">Check the file (optional)</h2>
+      <p>Each version is published with a checksum of the file (SHA-256). It lets you confirm that the file you downloaded is exactly the published one and was not damaged or changed. This is a manual check you can do if you download the file on a computer:</p>
+      <p class="sha"><span class="muted">MyShiftPay 1.7.0 (build 2), SHA-256</span><br><code>0713626eaac0103be71033b810f29b9d3872497dfcc1b2302fe4531a0db942ef</code></p>
+      <p class="muted">Windows: <code>certutil -hashfile FILE.apk SHA256</code>. Mac: <code>shasum -a 256 FILE.apk</code>. The checksums must match exactly. If they don't, do not install the file and tell us.</p>
+      <p class="muted">This is not the same as the digital signature check that Android does on its own when you update: Android installs a new version over the app you have only if both are signed with the same developer key. The checksum checks the downloaded file; the signature check protects the app already on your phone.</p>
+
+      <h2 id="feedback">Feedback and support</h2>
+      <p>You are one of the first people to use MyShiftPay on Android. Tell us what works, what doesn't, and any total that looks wrong.</p>
+      <p><a class="contact" href="mailto:support@myshiftpayapp.com?subject=MyShiftPay%20Android%20Early%20Access%20feedback&amp;body=Phone%20model%3A%20%0AAndroid%20version%3A%20%0AMyShiftPay%20version%3A%201.7.0%20(build%202)%0A%0AWhat%20happened%3A%20%0A">Send feedback</a></p>
+      <p class="muted">Please include your phone model, Android version and app version. A screenshot helps a lot.</p>
+      <p>See also: <a href="../how-to.html">How to use MyShiftPay</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy Policy</a></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 MyShiftPay</span>
+      <nav aria-label="Footer">
+        <a href="mailto:support@myshiftpayapp.com">support@myshiftpayapp.com</a>
+        <a href="../how-to.html">How to use</a>
+        <a href="./">Android</a>
+        <a href="../support.html">Support</a>
+        <a href="../privacy.html">Privacy Policy</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

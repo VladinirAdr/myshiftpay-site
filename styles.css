@@ -262,3 +262,31 @@ html[lang="ru"] .block h2 { max-width: 20ch; }
   .lang { padding: 2px 6px; }
 }
 @media (max-width: 340px) { .brand { font-size: 0; gap: 0; } }
+
+/* Android Early Access: home page choices and the /android/ page (v3) */
+.store-links { display: flex; flex-wrap: wrap; gap: 12px; }
+a.soon { color: inherit; text-decoration: none; }
+a.soon.android-link { background: var(--blue); border-color: transparent; }
+a.soon.android-link:hover { background: #1953c0; }
+.soon .tag {
+  font-size: 12px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase;
+  padding: 2px 8px; border-radius: 999px; background: rgba(255, 255, 255, 0.18);
+}
+.page-title .early {
+  display: inline-block; margin: 0 0 14px; padding: 3px 12px; border-radius: 999px;
+  border: 1px solid var(--cyan); color: var(--cyan); font-size: 13px; font-weight: 700;
+  letter-spacing: 0.06em; text-transform: uppercase;
+}
+.page-title .download {
+  display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin-top: 24px;
+  padding: 16px 26px; border-radius: 14px; background: var(--blue); color: #fff;
+  font-weight: 650; font-size: 18px; text-decoration: none;
+}
+.page-title a.download:hover { background: #1953c0; }
+.page-title .download[aria-disabled="true"] { background: rgba(255, 255, 255, 0.1); color: var(--on-navy-2); cursor: not-allowed; }
+.page-title .download small { font-size: 14px; font-weight: 500; }
+.prose ol, .prose ul { margin: 0 0 14px; padding-left: 22px; }
+.prose li { margin: 6px 0; }
+.prose .warn { background: #fff4e0; border-left: 4px solid #d98200; border-radius: 12px; padding: 12px 16px; }
+.prose .sha { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; }
+.prose code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 14px; overflow-wrap: anywhere; }
